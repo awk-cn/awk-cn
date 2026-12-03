@@ -147,23 +147,20 @@
 
 ---
 
-## 🏆 GitHub 荣誉
+## 📊 活动概览
 
 <div align="center">
 
-![trophy](https://github-profile-trophy.vercel.app/?username=awk-cn&theme=onestar&no-frame=true&row=1&margin-w=8)
+[![Followers](https://img.shields.io/github/followers/awk-cn?label=Followers&logo=github&style=flat-square)](https://github.com/awk-cn)
+[![Profile Views](https://komarev.com/ghpvc/?username=awk-cn&label=Views&color=0e75b6&style=flat-square)](https://github.com/awk-cn)
+[![Joined](https://img.shields.io/badge/Joined-2025-0e75b6?logo=github&style=flat-square)](https://github.com/awk-cn)
+[![NCDA](https://img.shields.io/badge/NCDA-%E5%8F%82%E8%B5%9B%E8%80%85-ffd200?style=flat-square)](https://www.ncda.net.cn/)
 
-</div>
+![awk-cn's contribution graph](https://ghchart.rshah.org/2c5364/awk-cn)
 
-## 📊 活动统计
-
-<div align="center">
-
-![awk-cn's GitHub stats](https://github-readme-stats.vercel.app/api?username=awk-cn&show_icons=true&theme=transparent&hide_border=true&locale=cn&count_private=true)
-&nbsp;
 ![GitHub Streak](https://streak-stats.demolab.com/?user=awk-cn&theme=transparent&hide_border=true&locale=zh)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=awk-cn&layout=compact&theme=transparent&hide_border=true&locale=cn)
+<sub>⬆ 贡献热力图会随提交逐渐变绿，成长中 🌱</sub>
 
 </div>
 
