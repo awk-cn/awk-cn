@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2027"/>
+      <stop offset="50%" stop-color="#203a43"/>
+      <stop offset="100%" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f7971e"/>
+      <stop offset="100%" stop-color="#ffd200"/>
+    </linearGradient>
+    <linearGradient id="herb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#11998e"/>
+      <stop offset="100%" stop-color="#38ef7d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#38ef7d" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38ef7d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#glow)"/>
+
+  <!-- 胶片齿孔（左侧） -->
+  <g fill="#ffffff" opacity="0.10">
+    <rect x="26" y="34" width="14" height="22" rx="3"/>
+    <rect x="26" y="74" width="14" height="22" rx="3"/>
+    <rect x="26" y="114" width="14" height="22" rx="3"/>
+    <rect x="26" y="154" width="14" height="22" rx="3"/>
+    <rect x="26" y="194" width="14" height="22" rx="3"/>
+    <rect x="26" y="234" width="14" height="22" rx="3"/>
+    <rect x="26" y="274" width="14" height="22" rx="3"/>
+  </g>
+
+  <!-- 装饰草本叶片（右侧） -->
+  <g transform="translate(930,70)" opacity="0.9">
+    <path d="M120 10 C 40 30, 10 110, 40 190 C 70 120, 130 90, 200 110 C 160 60, 160 25, 120 10 Z" fill="url(#herb)" opacity="0.55"/>
+    <path d="M120 10 C 90 60, 85 130, 95 185" stroke="#ffffff" stroke-width="3" fill="none" opacity="0.6" stroke-linecap="round"/>
+    <path d="M95 90 C 60 95, 45 120, 40 150" stroke="#ffffff" stroke-width="2.5" fill="none" opacity="0.5" stroke-linecap="round"/>
+    <path d="M103 120 C 130 122, 150 138, 158 165" stroke="#ffffff" stroke-width="2.5" fill="none" opacity="0.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- 大圆装饰 -->
+  <circle cx="1080" cy="250" r="120" fill="none" stroke="#ffd200" stroke-width="2" opacity="0.12"/>
+  <circle cx="1080" cy="250" r="90" fill="none" stroke="#ffd200" stroke-width="1.5" opacity="0.08"/>
+
+  <!-- 主标题 -->
+  <text x="90" y="150" font-size="76" font-weight="800" fill="#ffffff" letter-spacing="4">艾维凯</text>
+  <text x="92" y="198" font-size="30" font-family="'Cascadia Code','Consolas',monospace" fill="url(#gold)" font-weight="600">@awk-cn</text>
+
+  <!-- 分隔线 -->
+  <rect x="92" y="216" width="64" height="4" rx="2" fill="url(#gold)"/>
+
+  <!-- 副标题 -->
+  <text x="92" y="252" font-size="22" fill="#d7e3ea" font-weight="400">数字媒体 · 交互设计与影像创作者</text>
+  <text x="92" y="282" font-size="16" fill="#8fb0c0" font-weight="300">用代码与画面，讲有温度的故事 · Interactive · Film · AI</text>
+</svg>
