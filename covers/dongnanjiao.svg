@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a1810"/><stop offset="100%" stop-color="#4a2c1a"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffb74d" stop-opacity="0.45"/><stop offset="100%" stop-color="#ffb74d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#bg)"/>
+  <circle cx="430" cy="150" r="150" fill="url(#warm)"/>
+  <!-- 俯视圆盘 -->
+  <g transform="translate(430,150)">
+    <ellipse cx="0" cy="0" rx="118" ry="96" fill="#5d4037"/>
+    <ellipse cx="0" cy="0" rx="100" ry="80" fill="#d4a373"/>
+    <ellipse cx="0" cy="0" rx="70" ry="54" fill="#c08552"/>
+    <ellipse cx="0" cy="-6" rx="46" ry="34" fill="#efe0c8"/>
+    <!-- 筷子 -->
+    <rect x="-6" y="-96" width="4" height="120" rx="2" fill="#3e2723" transform="rotate(-12)"/>
+    <rect x="10" y="-96" width="4" height="120" rx="2" fill="#3e2723" transform="rotate(12)"/>
+    <!-- 热气 -->
+    <path d="M-20 -50 q -8 -14 0 -28 q 8 -14 0 -28" stroke="#ffcc80" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+    <path d="M0 -54 q -8 -14 0 -28 q 8 -14 0 -28" stroke="#ffcc80" stroke-width="3" fill="none" opacity="0.4" stroke-linecap="round"/>
+  </g>
+  <rect x="0" y="268" width="600" height="72" fill="#000000" opacity="0.55"/>
+  <rect x="28" y="280" width="5" height="48" rx="2" fill="#ffb74d"/>
+  <text x="46" y="302" font-size="24" font-weight="700" fill="#ffffff">东南角 · 留一副碗筷</text>
+  <text x="46" y="325" font-size="13" fill="#e0b88a">AIGC 微电影 · 75s · 4K · 41 镜</text>
+  <g transform="translate(470,22)"><rect width="108" height="26" rx="13" fill="#ffb74d"/><text x="54" y="18" font-size="12" font-weight="700" fill="#2a1810" text-anchor="middle">AIGC 微电影</text></g>
+</svg>

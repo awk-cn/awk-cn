@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0b2e"/><stop offset="100%" stop-color="#2d1b4e"/>
+    </linearGradient>
+    <linearGradient id="node" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c4dff"/><stop offset="100%" stop-color="#448aff"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#bg)"/>
+  <circle cx="300" cy="150" r="160" fill="#7c4dff" opacity="0.06"/>
+  <!-- 连线 -->
+  <g stroke="#b388ff" stroke-width="2" fill="none" opacity="0.6">
+    <path d="M120 100 C 200 70, 240 130, 300 130" />
+    <path d="M120 200 C 200 230, 240 170, 300 170" />
+    <path d="M360 130 C 420 100, 460 150, 520 150" />
+    <path d="M360 170 C 420 200, 460 150, 520 150" />
+  </g>
+  <!-- 节点 -->
+  <g>
+    <rect x="70" y="80" width="80" height="40" rx="8" fill="#311b56" stroke="#b388ff" stroke-width="1.5"/>
+    <text x="110" y="105" font-size="13" fill="#e1bee7" text-anchor="middle" font-weight="600">首帧</text>
+    <rect x="70" y="180" width="80" height="40" rx="8" fill="#311b56" stroke="#b388ff" stroke-width="1.5"/>
+    <text x="110" y="205" font-size="13" fill="#e1bee7" text-anchor="middle" font-weight="600">提示词</text>
+    <rect x="270" y="110" width="90" height="60" rx="10" fill="url(#node)"/>
+    <text x="315" y="138" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">图生视频</text>
+    <text x="315" y="156" font-size="10" fill="#e3f2fd" text-anchor="middle" font-family="Consolas,monospace">LTX / Wan2.2</text>
+    <rect x="470" y="130" width="80" height="40" rx="8" fill="#311b56" stroke="#b388ff" stroke-width="1.5"/>
+    <text x="510" y="155" font-size="13" fill="#e1bee7" text-anchor="middle" font-weight="600">成片</text>
+  </g>
+  <!-- 小圆点装饰 -->
+  <g fill="#b388ff"><circle cx="300" cy="70" r="3"/><circle cx="200" cy="260" r="3"/><circle cx="460" cy="70" r="3"/><circle cx="420" cy="250" r="3"/></g>
+  <rect x="0" y="268" width="600" height="72" fill="#000000" opacity="0.55"/>
+  <rect x="28" y="280" width="5" height="48" rx="2" fill="#7c4dff"/>
+  <text x="46" y="302" font-size="24" font-weight="700" fill="#ffffff">AI 视频工作流</text>
+  <text x="46" y="325" font-size="13" fill="#b39ddb">Wan2.2 · LTX2.5 · 关键帧 · ComfyUI</text>
+  <g transform="translate(470,22)"><rect width="108" height="26" rx="13" fill="#7c4dff"/><text x="54" y="18" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">AI 管线</text></g>
+</svg>

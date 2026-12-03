@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1d2a"/><stop offset="100%" stop-color="#16384a"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cfd8dc"/><stop offset="100%" stop-color="#78909c"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" fill="url(#bg)"/>
+  <!-- 远山 -->
+  <path d="M0 210 L120 150 L230 200 L340 140 L460 205 L600 160 L600 340 L0 340 Z" fill="#0a1620" opacity="0.6"/>
+  <!-- 水面线 -->
+  <g stroke="#4fc3f7" stroke-width="1.2" fill="none" opacity="0.35">
+    <path d="M0 232 Q150 224 300 232 T600 232"/>
+    <path d="M0 250 Q150 242 300 250 T600 250" opacity="0.6"/>
+  </g>
+  <!-- 小舟 -->
+  <g transform="translate(350,170)">
+    <path d="M0 30 Q60 60 150 30 L138 14 Q60 4 12 14 Z" fill="url(#ink)"/>
+    <path d="M48 14 L52 -16 L92 -16 L88 14 Z" fill="#546e7a" opacity="0.85"/>
+    <line x1="70" y1="-16" x2="70" y2="14" stroke="#37474f" stroke-width="1.5"/>
+  </g>
+  <!-- 压舱石 + 涟漪 -->
+  <g transform="translate(470,238)">
+    <rect x="-18" y="-14" width="36" height="28" rx="5" fill="#8d8d8d"/>
+    <ellipse cx="0" cy="2" rx="40" ry="9" fill="none" stroke="#4fc3f7" stroke-width="1.2" opacity="0.45"/>
+    <ellipse cx="0" cy="2" rx="62" ry="14" fill="none" stroke="#4fc3f7" stroke-width="1" opacity="0.25"/>
+  </g>
+  <rect x="0" y="268" width="600" height="72" fill="#000000" opacity="0.55"/>
+  <rect x="28" y="280" width="5" height="48" rx="2" fill="#4fc3f7"/>
+  <text x="46" y="302" font-size="26" font-weight="700" fill="#ffffff">廉石压舟</text>
+  <text x="46" y="325" font-size="13" fill="#9fc5d8">AIGC 水墨微电影 · 120s · 廉洁文化</text>
+  <g transform="translate(470,22)"><rect width="108" height="26" rx="13" fill="#4fc3f7"/><text x="54" y="18" font-size="12" font-weight="700" fill="#0b1d2a" text-anchor="middle">AIGC 微电影</text></g>
+</svg>
